@@ -1,0 +1,7 @@
+pyproject.toml
+trishula_crawl.py
+trishula_crawl.egg-info/PKG-INFO
+trishula_crawl.egg-info/SOURCES.txt
+trishula_crawl.egg-info/dependency_links.txt
+trishula_crawl.egg-info/requires.txt
+trishula_crawl.egg-info/top_level.txt
